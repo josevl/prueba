@@ -16,3 +16,11 @@
 01/02/2026  15:05               307 jose.txt
                1 archivos            307 bytes
                1 dirs   6.108.299.264 bytes libres
+ El volumen de la unidad C no tiene etiqueta.
+ El n£mero de serie del volumen es: 2EFB-A2B0
+
+ Directorio de C:\jose
+
+[.]        jose.txt   
+               1 archivos            614 bytes
+               1 dirs   6.107.750.400 bytes libres
