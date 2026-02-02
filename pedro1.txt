@@ -1,0 +1,11 @@
+ El volumen de la unidad C no tiene etiqueta.
+ El n£mero de serie del volumen es: 2EFB-A2B0
+
+ Directorio de C:\jose
+
+02/02/2026  22:42    <DIR>          .
+02/02/2026  22:38               860 jose.txt
+02/02/2026  22:38                14 juan.txt
+02/02/2026  22:42                 0 pedro1.txt
+               3 archivos            874 bytes
+               1 dirs   5.265.063.936 bytes libres
